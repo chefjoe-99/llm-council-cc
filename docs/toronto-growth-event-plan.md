@@ -24,7 +24,7 @@ Everything else is downstream of venue model. There are three, and only one of t
 
 Toronto candidates with taprooms/event rooms in the right size class — Bandit Brewery (Roncesvalles), Left Field (Leslieville), Rorschach (Leslieville), Blood Brothers (Bloordale), Burdock Music Hall (Bloordale), Henderson (Junction), Godspeed (Danforth), Northern Maverick (King West — has a kitchen, so outside food is unlikely). Also worth a call: Gladstone House and 100 Steps for a more polished room.
 
-Ask every venue the same six questions, in this order:
+Ask every venue the same seven questions, in this order:
 
 1. Can we bring in outside catering, and is there a plating/service fee?
 2. Weeknight room rental vs. minimum spend — and does food count toward the minimum?
@@ -32,8 +32,9 @@ Ask every venue the same six questions, in this order:
 4. Is the space semi-private or fully private, and what's the fire capacity?
 5. Do you require a certificate of insurance from us?
 6. What's your deposit and cancellation policy?
+7. What else is open within a ten-minute walk after 10:30pm?
 
-Question 1 is disqualifying. Ask it first and don't waste a site visit on a no.
+Question 1 is disqualifying. Ask it first and don't waste a site visit on a no. Question 7 looks soft and isn't — see §6. A great room with nothing around it costs you the after party, and the after party is where the network actually forms.
 
 ---
 
@@ -68,7 +69,7 @@ Lean+ is **~$47 per head** at 50 attendees. That number is your sponsor conversa
 | Door — $40 × 5 | $200 | Price the door high; it pushes pre-sales |
 | *less ticketing fees* | *–$165* | |
 | **Ticket net** | **$1,285** | |
-| Title sponsor × 1 | $1,500 | The break-even lever. See §6 |
+| Title sponsor × 1 | $1,500 | The break-even lever. See §7 |
 | **Total** | **$2,785** | |
 
 **Lean+ break-even: $2,365 cost vs. $2,785 revenue = ~$420 surplus**, which becomes the deposit on event #2.
@@ -128,14 +129,42 @@ Optional alternate: **"Growth Confessions"** — failures only, what we spent, w
 | 7:20 | Sponsor — 2 minutes, hard stop, timed |
 | 7:25 | Three teardowns, 12 min each + 3 min Q |
 | 8:10 | Back to open floor. Second food drop 8:15. Music up |
-| 10:00 | Last call |
-| 10:30 | Out |
+| 10:00 | Last call. Announce the after party from the mic — name, pin, who's leading |
+| 10:30 | Out. One person leads the walk; don't let the group re-form on the sidewalk |
+| 12:00 | You leave. The host leaving is everyone's permission to stop |
 
 **The name tag is your networking mechanic.** Two blanks, big Sharpie: *what I'm growing* and *what I need*. It costs $40 and it does more for connection quality than any icebreaker, because it gives strangers a legitimate reason to walk up to someone.
 
 ---
 
-## 6. Sponsorship — the actual break-even lever
+## 6. The after party
+
+The program ends at 10:30. The event ends when people run out of reasons to stay, and for 15–20 of them that isn't 10:30. Those are the people who came alone, stayed, and will speak at or sponsor event #2. **The after party is not an add-on. It's the highest-value hour of the night and it should cost you nothing.**
+
+**Five rules:**
+
+1. **It costs $0.** No rental, no minimum, no pre-bought tab. You are bringing twenty people into a bar at 10:45 on a Tuesday — that's a gift to them, not a booking. Ask for the back corner or a few high-tops held until 11:00, and refuse any minimum spend attached to it. If a bar wants to charge you for a weeknight room at that hour, walk to the next one.
+2. **Walkable, under ten minutes.** This is a constraint on your *primary* venue, so check it before you sign the brewery. A cab ride loses half the group on the sidewalk.
+3. **Reserve for 20, not 60.** Roughly 30% carry over. Over-reserving is how you get billed for empty seats and how a bar stops picking up your calls.
+4. **Name a leader and announce it from the mic.** At last call (10:00): say the bar's name, drop the pin in the event chat, and have one person physically lead the walk at 10:30. Un-led after parties dissolve at the door.
+5. **Print the address on the back of the name tag.** Costs nothing, and it kills the "where are we going?" phone shuffle that scatters a group.
+
+**Use the DJ as leverage.** If he wants a second set, that's a real offer: a bar on a weeknight will happily give up a corner and the AUX to someone arriving with twenty people and a DJ, for free. Ask for the corner and the set as one package — it converts far better than asking for space alone.
+
+**Money.** Base cost is zero and should stay zero. Two optional plays, both funded externally:
+
+- **First round, ~$250** — only if someone else is paying. Never out of the break-even budget.
+- **After-party sponsor, $500** — new inventory worth selling. *"Drinks at [bar] courtesy of X"* is the most-remembered $500 in event sponsorship, and it's the right tier for a company that can't clear $1,500. See §7.
+
+**Your job there is three conversations:** next event's speaker, next event's sponsor, next venue partner. Then **leave by midnight.** The host leaving is everyone's permission to stop, and you have a recap to ship in 72 hours.
+
+**On liability:** at a public bar you're a group of guests, not the host of record — which is precisely why you don't run a communal tab or buy rounds for strangers. Keep it a cash bar, put transit and rideshare in the sign-off, and don't be the one who closes the place.
+
+**Neighbourhood pairing** (another reason to choose the primary venue for its street, not just its room): Bloordale and Dundas West, Ossington, Queen West, Leslieville, the Junction. Each has a strip within a ten-minute walk of a brewery.
+
+---
+
+## 7. Sponsorship — the actual break-even lever
 
 One sponsor at $1,500 is the difference between a $30 ticket and a $50 ticket. Sell it on cost-per-qualified-reach: **$1,500 for face time with 50 Toronto growth marketers, founders and operators is ~$30 a head**, against a LinkedIn lead that runs several times that and never shakes anyone's hand.
 
@@ -147,7 +176,7 @@ One sponsor at $1,500 is the difference between a $30 ticket and a $50 ticket. S
 
 **The $1,500 package:** logo on the Luma/Eventbrite page, signage and slide, 2-minute mic slot, 5 comp tickets, opt-in attendee list (say "opt-in" and mean it), a post-event recap one-pager, and **right of first refusal on the next event at the same price**. That last line is what turns one sponsor into a recurring revenue base.
 
-**Also sell, separately:** the bar tab / welcome drink ($500 — "first drink courtesy of X" is the best-remembered sponsorship in the room) and the food ($400 or in-kind from the caterer).
+**Also sell, separately:** the bar tab / welcome drink ($500 — "first drink courtesy of X" is the best-remembered sponsorship in the room), the after party ($500 — see §6), and the food ($400 or in-kind from the caterer). These three lower tiers are how you convert the companies that pass on $1,500, and two of them together beat one title sponsor.
 
 **Ask 8–10 to close 1.** Start six weeks out. Warm intros only; cold sponsor outreach for a first-time event rarely converts.
 
@@ -155,7 +184,7 @@ One sponsor at $1,500 is the difference between a $30 ticket and a $50 ticket. S
 
 ---
 
-## 7. Filling the room
+## 8. Filling the room
 
 You need ~60 tickets sold to seat 50–55. Rule of thumb: **4–5× reach to conversion**, so 250–350 relevant people need to actually see this.
 
@@ -182,19 +211,20 @@ You need ~60 tickets sold to seat 50–55. Rule of thumb: **4–5× reach to con
 
 ---
 
-## 8. Risks, ranked by what actually goes wrong
+## 9. Risks, ranked by what actually goes wrong
 
 1. **Venue says no to outside food after you've committed.** Ask question #1 first, get the yes in writing in the contract.
 2. **Music too loud, room leaves at 8:45.** The volume brief in §4. This kills more networking events than anything else.
 3. **No-shows.** Paid tickets + a reminder 24h out + catering at 90%.
-4. **No sponsor.** Dated fallback at T-3 weeks (§6). Don't let it drift.
+4. **No sponsor.** Dated fallback at T-3 weeks (§7). Don't let it drift.
 5. **Speaker drops at T-1 week.** Book a fourth as a floater from day one.
 6. **Nobody talks to anybody.** Name tag prompts, and you personally make 10 introductions. That's your job all night — not logistics. Delegate logistics to one friend with the run sheet.
-7. **Overpouring on the venue minimum.** If it's a min-spend deal, cash bar means guests' own spend counts toward it. Confirm that in writing; it's the difference between $0 and $1,200.
+7. **The after party dissolves on the sidewalk.** Named bar, named leader, address on the name tag, announced from the mic at 10:00 — not decided by committee at the door.
+8. **Overpouring on the venue minimum.** If it's a min-spend deal, cash bar means guests' own spend counts toward it. Confirm that in writing; it's the difference between $0 and $1,200.
 
 ---
 
-## 9. How this becomes a business
+## 10. How this becomes a business
 
 Event #1 breaks even. That's correct and it's the point — you're buying three assets: **a list, a content library, and proof.**
 
